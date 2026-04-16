@@ -7,12 +7,55 @@
 
 import SwiftUI
 
-struct Session_3: View {
+struct Session3: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        VStack(spacing: 20) {
+
+            
+            VStack {
+                Text("Im a donk")
+                    .font(.largeTitle)
+                    .foregroundColor(.blue)
+
+                Image("Donkey")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 280, height: 150)
+            }
+
+            
+            HStack {
+                Text("Im raw at basketball")
+                    .padding(10)
+                    .font(.headline)
+                    .background(Color.white)
+                    .cornerRadius(10)
+                    .shadow(color: .gray, radius: 5, x: 5, y: 3)
+
+                Image("basketball")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 150, height: 150)
+            }
+
+            
+            ZStack {
+                Image("basketball")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(height: 160)
+
+                Image("Donkey")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 200, height: 150)
+                    .offset(y: 40)
+            }
+        }
+        .padding()
     }
 }
 
 #Preview {
-    Session_3()
+    Session3()
 }
